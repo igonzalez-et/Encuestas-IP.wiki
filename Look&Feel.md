@@ -1,4 +1,4 @@
-En aquesta wiki farem una documentació de el nostre Look%Feel.
+En aquesta wiki farem una documentació de el nostre Look&Feel.
 
 ### Hem escollit aquests colors per a la nostra pàgina:
 
