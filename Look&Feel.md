@@ -10,5 +10,8 @@ En aquesta wiki farem una documentació de el nostre Look%Feel.
 #4C4C4C <br>
 ![imatge](https://user-images.githubusercontent.com/77338435/212356796-31bba01e-f91a-4cb6-9284-0fdd22b10733.png)<br>
 
+**Botons:**<br>
+#85C7F2 <br>
+![imatge](https://user-images.githubusercontent.com/77338435/212357215-c5278ecd-9ca2-4705-b8f8-9c985f32840f.png)
 
 
