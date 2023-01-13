@@ -1,3 +1,4 @@
 
 Hem escollit per al body:<br>
-#DBDBDB ![imatge](https://user-images.githubusercontent.com/77338435/212355715-83a020c1-a8c4-44cf-9632-88b85454258a.png)
+#DBDBDB <br>
+![imatge](https://user-images.githubusercontent.com/77338435/212355715-83a020c1-a8c4-44cf-9632-88b85454258a.png)
