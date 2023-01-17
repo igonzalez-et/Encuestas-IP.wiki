@@ -16,3 +16,6 @@
 ### usuarios:
 Aquesta taula emmagatzema un ID únic per a cada usuari, el seu correu electrònic (no és pot repetir), una contrasenya encriptada i el seu rol, que pot ser "admin" o "profesor".
 
+### encuestas:
+Aquesta taula emmagatzema un ID únic per a cada enquesta, el text que és el títol de l'enquesta, la data d'inici que és exactament el dia i hora en què es crea l'enquesta, la data final que és un dia després de la creació i la ID del creador.
+
