@@ -25,11 +25,13 @@ Aquesta és una taula auxiliar que ens ajuda a fer una relacio n m entre les tau
 ### preguntas:
 Aquesta taula emmagatzema un ID únic per a cada pregunta, el text que és la pregunta en si i l'ID del tipus de dubte que és.
 
-### encuestas_tiene_preguntas
+### encuestas_tiene_preguntas:
 Aquesta és una taula auxiliar que ens ajuda a fer una relacio n m entre les taules preguntas i encuestas, ja que una pregunta pot estar en n enquestes i una enquesta té m preguntes.
 
-### tipos_preguntas
+### tipos_preguntas:
 Aquesta taula emmagatzema un ID únic per a cada tipus de pregunta i un text que ens marca els diferents tipus de pregunta que hi ha, entre ells estan: text, numèric, simple i múltiple.
 
-### respuestas_alumnos
+### respuestas_alumnos:
 Aquesta taula emmagatzema un ID únic per a cada resposta, el text de la resposta (en cas de ser un tipus text), l'ID de la pregunta a la qual esta associada, l'ID de l'opcio (en cas de ser múltiple o simple), l'ID de l'enquesta associada i l'ID del professor associat.
+
+### opciones:
