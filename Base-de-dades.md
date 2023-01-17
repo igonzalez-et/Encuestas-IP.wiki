@@ -12,3 +12,7 @@
 * **tipos_preguntas**
 * **respuestas_alumnos**
 * **opciones**
+
+### usuarios:
+Aquesta taula emmagatzema un ID únic per a cada usuari, el seu correu electrònic (no és pot repetir), una contrasenya encriptada i el seu rol, que pot ser "admin" o "profesor".
+
