@@ -16,3 +16,14 @@ Usuari Rol Professor:
 Usuari Rol Admin:
 
 ![Diagrama sin título drawio (4)](https://user-images.githubusercontent.com/96046002/213419833-1a1dee86-b285-4e57-9499-58d13bff2832.png)
+
+### poll.php
+Llistat:
+
+![Diagrama sin título drawio (5)](https://user-images.githubusercontent.com/96046002/213420089-d7f87991-a862-461d-b00d-4d0eb52c0da1.png)
+
+
+Creació Enquesta (Provisional):
+
+![Diagrama sin título drawio (6)](https://user-images.githubusercontent.com/96046002/213420282-4a888375-587a-4a51-a755-59e9522df0b0.png)
+
