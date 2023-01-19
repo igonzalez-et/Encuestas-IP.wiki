@@ -9,7 +9,10 @@
 
 ### dashboard.php
 Usuari Rol Professor:
+
 ![Diagrama sin título drawio (3)](https://user-images.githubusercontent.com/96046002/213419663-48bd56ee-0153-47ce-94c4-cd6b6f8af844.png)
 
+
 Usuari Rol Admin:
+
 ![Diagrama sin título drawio (4)](https://user-images.githubusercontent.com/96046002/213419833-1a1dee86-b285-4e57-9499-58d13bff2832.png)
