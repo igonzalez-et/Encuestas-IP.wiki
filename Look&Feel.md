@@ -16,7 +16,7 @@ En aquesta wiki farem una documentació de el nostre Look&Feel.
 
 **Pàgina d'inici:**<br>
 #2196f3 <br>
-![image](https://user-images.githubusercontent.com/77338435/214651213-261b08bd-e12b-47c5-989f-630621b655c1.png)
+![image](https://user-images.githubusercontent.com/77338435/214651353-37722594-aaa8-4881-8be3-0b37398ca7f9.png)
 
 
 
