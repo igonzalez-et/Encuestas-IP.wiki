@@ -14,4 +14,9 @@ En aquesta wiki farem una documentació de el nostre Look&Feel.
 #85C7F2 <br>
 ![imatge](https://user-images.githubusercontent.com/77338435/212357215-c5278ecd-9ca2-4705-b8f8-9c985f32840f.png)
 
+**Pàgina d'inici:**<br>
+#2196f3 <br>
+![image](https://user-images.githubusercontent.com/77338435/214651213-261b08bd-e12b-47c5-989f-630621b655c1.png)
+
+
 
