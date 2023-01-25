@@ -18,5 +18,10 @@ En aquesta wiki farem una documentació de el nostre Look&Feel.
 #2196f3 <br>
 ![image](https://user-images.githubusercontent.com/77338435/214651501-0f41e41c-61a8-4d9c-a067-d0facbe96448.png)
 
+**Missatges CSS:**<br>
+#008d00 <br>
+![image](https://user-images.githubusercontent.com/77338435/214651836-251d3ee6-0248-4c7a-8975-ec4940217d56.png)
+
+
 
 
