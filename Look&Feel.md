@@ -25,8 +25,8 @@ En aquesta wiki farem una documentació de el nostre Look&Feel.
 ![image](https://user-images.githubusercontent.com/77338435/214652311-62cf8fb7-1073-4755-90e1-001645113f4a.png)<br>
 #0036c9 <br>
 ![image](https://user-images.githubusercontent.com/77338435/214652138-cdc211c8-38a3-4092-a8d3-ae44d44d47fc.png)<br>
-#ff0000 <br>
-![image](https://user-images.githubusercontent.com/77338435/214652020-b4af041b-cd6e-4f3a-9bee-3bfbbe7ddb7c.png)<br>
+#ffa500 <br>
+![image](https://user-images.githubusercontent.com/77338435/214652500-f8323c00-37c6-4510-802e-739fa883ba93.png)<br>
 
 
 
